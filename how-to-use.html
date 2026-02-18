@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Use | SecureWave VPN</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .step-card {
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="glass">
+        <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" style="color: #007aff;">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            SecureWave
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="how-to-use.html" class="active" data-i18n="nav_how">How to Use</a></li>
+            <li><a href="features.html" data-i18n="nav_features">Features</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="lang-toggle" onclick="toggleLanguage()">EN | SI</button>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 150px; max-width: 800px; margin: 0 auto;">
+        <div class="section-header" data-anime>
+            <h1 class="section-title" data-i18n="how_title">How to Use</h1>
+        </div>
+
+        <div class="glass step-card" data-anime>
+            <h2 style="margin-bottom: 20px;" data-i18n="how_step1_title">📱 Method 1: Import from File (Recommended)
+            </h2>
+            <div data-i18n="how_step1_desc" style="white-space: pre-line; color: var(--text-muted);">
+                1. Download the .ehi file to your phone
+                2. Open HTTP Injector
+                3. Tap 3 dots (⋮)
+                4. Tap Import Config
+                5. Choose Import From Storage
+                6. Select .ehi file
+                7. Enter password (if locked)
+                8. Tap CONNECT
+            </div>
+        </div>
+
+        <div class="glass step-card" data-anime>
+            <h2 style="margin-bottom: 20px;">📂 Method 2: Open Directly from File Manager</h2>
+            <ul style="list-style: none; color: var(--text-muted);">
+                <li style="margin-bottom: 10px;">1. Open File Manager</li>
+                <li style="margin-bottom: 10px;">2. Tap .ehi file</li>
+                <li style="margin-bottom: 10px;">3. Choose Open with → HTTP Injector</li>
+                <li>4. It auto imports</li>
+            </ul>
+        </div>
+
+        <div class="glass step-card" style="border-color: rgba(255, 100, 100, 0.3);" data-anime>
+            <h2 style="margin-bottom: 20px; color: #ff6b6b;">⚠️ Troubleshooting</h2>
+            <ul style="list-style: none; color: var(--text-muted);">
+                <li style="margin-bottom: 10px;">• Check .ehi extension</li>
+                <li style="margin-bottom: 10px;">• Update HTTP Injector</li>
+                <li style="margin-bottom: 10px;">• If Invalid Config → file expired/corrupted</li>
+                <li>• Ask provider for password if locked</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo">SecureWave</div>
+        <p class="copyright" data-i18n="copyright">© 2026 SecureWave VPN. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

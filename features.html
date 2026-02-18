@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | SecureWave VPN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="glass">
+        <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" style="color: #007aff;">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            SecureWave
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="how-to-use.html" data-i18n="nav_how">How to Use</a></li>
+            <li><a href="features.html" class="active" data-i18n="nav_features">Features</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="lang-toggle" onclick="toggleLanguage()">EN | SI</button>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 150px;">
+        <div class="section-header" data-anime>
+            <h1 class="section-title" data-i18n="feature_title">Premium Features</h1>
+        </div>
+
+        <section class="grid">
+            <div class="glass card" data-anime>
+                <div class="card-icon">⚡</div>
+                <h3 data-i18n="feature_1_title">Ultra Fast Servers</h3>
+                <p data-i18n="feature_1_desc">Experience speeds up to 10Gbps with our low-latency global network.</p>
+            </div>
+            <div class="glass card" data-anime>
+                <div class="card-icon">🛡️</div>
+                <h3 data-i18n="feature_2_title">Military Grade Encryption</h3>
+                <p data-i18n="feature_2_desc">AES-256 bit encryption keeps your data safe from prying eyes.</p>
+            </div>
+            <div class="glass card" data-anime>
+                <div class="card-icon">👁️‍🗨️</div>
+                <h3 data-i18n="feature_3_title">No Logs Policy</h3>
+                <p data-i18n="feature_3_desc">We never track, collect, or share your private data. Ever.</p>
+            </div>
+            <div class="glass card" data-anime>
+                <div class="card-icon">🌍</div>
+                <h3>Global Coverage</h3>
+                <p>Access servers in over 100 countries and 500+ cities worldwide.</p>
+            </div>
+            <div class="glass card" data-anime>
+                <div class="card-icon">🎮</div>
+                <h3>Gaming Optimized</h3>
+                <p>Low ping and stable connections for a lag-free gaming experience.</p>
+            </div>
+            <div class="glass card" data-anime>
+                <div class="card-icon">📱</div>
+                <h3>Multi-Device Support</h3>
+                <p>Protect all your devices with a single account. iOS, Android, Windows, and MacOS.</p>
+            </div>
+        </section>
+
+        <section id="faq" style="max-width: 800px; margin: 0 auto;">
+            <div class="section-header" data-anime>
+                <h2 class="section-title">FAQ</h2>
+            </div>
+            <div class="glass faq-container" data-anime style="padding: 20px;">
+                <details
+                    style="margin-bottom: 20px; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; cursor: pointer;">
+                    <summary style="font-weight: 600; font-size: 1.1rem; list-style: none;">What is an .ehi file?
+                    </summary>
+                    <p style="margin-top: 10px; color: var(--text-muted);">An .ehi file is a configuration file used by
+                        the HTTP Injector app to provide free or unrestricted internet access using custom payloads and
+                        servers.</p>
+                </details>
+                <details
+                    style="margin-bottom: 20px; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; cursor: pointer;">
+                    <summary style="font-weight: 600; font-size: 1.1rem; list-style: none;">Is it safe to use?</summary>
+                    <p style="margin-top: 10px; color: var(--text-muted);">Yes, SecureWave configurations use encrypted
+                        tunnels. However, always ensure you download configs from trusted sources like us.</p>
+                </details>
+                <details style="cursor: pointer;">
+                    <summary style="font-weight: 600; font-size: 1.1rem; list-style: none;">How do I update configs?
+                    </summary>
+                    <p style="margin-top: 10px; color: var(--text-muted);">Simply visit our website regularly to
+                        download the latest .ehi files as older ones may expire.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">SecureWave</div>
+        <p class="copyright" data-i18n="copyright">© 2026 SecureWave VPN. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureWave VPN | Fast & Secure Internet Freedom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="glass">
+        <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" style="color: #007aff;">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            SecureWave
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
+            <li><a href="how-to-use.html" data-i18n="nav_how">How to Use</a></li>
+            <li><a href="features.html" data-i18n="nav_features">Features</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="lang-toggle" onclick="toggleLanguage()">EN | SI</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-badge" data-anime data-i18n="hero_badge">Next Generation Security</div>
+            <h1 data-anime data-i18n="hero_title">Fast. Secure. Unlimited Internet Freedom.</h1>
+            <p data-anime data-i18n="hero_desc">The world's most advanced VPN with military-grade encryption and
+                ultra-fast servers worldwide.</p>
+            <a href="#downloads" class="btn-primary" data-anime data-i18n="hero_btn">Get Secured Now</a>
+
+            <div class="shield-container" data-anime>
+                <div class="pulse-ring"></div>
+                <div class="shield-icon"></div>
+            </div>
+        </section>
+
+        <section id="downloads">
+            <div class="section-header" data-anime>
+                <h2 class="section-title" data-i18n="sec_configs">Available Configurations</h2>
+                <p data-i18n="sec_configs_desc">Download the latest high-speed .ehi files for your favorite platforms.
+                </p>
+            </div>
+            <div class="config-grid" id="configGrid" data-anime>
+                <!-- Config cards injected by JS -->
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="section-header" data-anime>
+                <h2 class="section-title" data-i18n="feature_title">Premium Features</h2>
+            </div>
+            <div class="grid">
+                <div class="glass card" data-anime>
+                    <div class="card-icon">⚡</div>
+                    <h3 data-i18n="feature_1_title">Ultra Fast Servers</h3>
+                    <p data-i18n="feature_1_desc">Experience speeds up to 10Gbps with our low-latency global network.
+                    </p>
+                </div>
+                <div class="glass card" data-anime>
+                    <div class="card-icon">🛡️</div>
+                    <h3 data-i18n="feature_2_title">Military Grade Encryption</h3>
+                    <p data-i18n="feature_2_desc">AES-256 bit encryption keeps your data safe from prying eyes.</p>
+                </div>
+                <div class="glass card" data-anime>
+                    <div class="card-icon">👁️‍🗨️</div>
+                    <h3 data-i18n="feature_3_title">No Logs Policy</h3>
+                    <p data-i18n="feature_3_desc">We never track, collect, or share your private data. Ever.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <div class="section-header" data-anime>
+                <h2 class="section-title" data-i18n="pricing_title">Flexible Plans</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="glass pricing-card" data-anime>
+                    <div class="price-title" data-i18n="pricing_free">Free</div>
+                    <div class="price">$0<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>Basic Speed</li>
+                        <li>3 Regions</li>
+                        <li>1 Device</li>
+                    </ul>
+                    <a href="#" class="btn-primary" style="background: var(--glass-border); box-shadow: none;">Select
+                        Plan</a>
+                </div>
+                <div class="glass pricing-card featured" data-anime>
+                    <div class="price-title" data-i18n="pricing_pro">Pro</div>
+                    <div class="price">$9<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>Ultra Speed</li>
+                        <li>50+ Regions</li>
+                        <li>5 Devices</li>
+                        <li>No Ads</li>
+                    </ul>
+                    <a href="#" class="btn-primary">Go Pro</a>
+                </div>
+                <div class="glass pricing-card" data-anime>
+                    <div class="price-title" data-i18n="pricing_ultra">Ultra</div>
+                    <div class="price">$19<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>Turbo Speed</li>
+                        <li>100+ Regions</li>
+                        <li>Unlimited Devices</li>
+                        <li>24/7 Priority Support</li>
+                    </ul>
+                    <a href="#" class="btn-primary" style="background: var(--glass-border); box-shadow: none;">Select
+                        Plan</a>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <div class="section-header" data-anime>
+                <h2 class="section-title">What Our Users Say</h2>
+            </div>
+            <div class="grid">
+                <div class="glass card" data-anime>
+                    <p style="font-style: italic; margin-bottom: 20px;">"The fastest connection I've ever had using .ehi
+                        files. Highly recommended!"</p>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--gradient-2);">
+                        </div>
+                        <div>
+                            <div style="font-weight: 600;">Alex Johnson</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Pro User</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass card" data-anime>
+                    <p style="font-style: italic; margin-bottom: 20px;">"Finally, a VPN that supports Sinhala and has a
+                        beautiful design."</p>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--gradient-1);">
+                        </div>
+                        <div>
+                            <div style="font-weight: 600;">Kasun Perera</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Regular User</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">SecureWave</div>
+        <p class="copyright" data-i18n="copyright">© 2026 SecureWave VPN. All rights reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/94756667333" class="whatsapp-float" target="_blank">
+        <svg width="35" height="35" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M12.031 6.172c-2.135 0-4.141.832-5.648 2.339-1.464 1.465-2.28 3.424-2.298 5.513-.017 2.052.75 4.015 2.158 5.525l-.01.011c.159.167.248.389.248.621l-.014 2.153 2.106-.607c.214-.061.442-.047.647.042 1.411.605 2.943.924 4.545.924 5.928 0 10.75-4.822 10.75-10.75s-4.822-10.772-10.75-10.772zm5.732 14.897c-1.63.882-3.483 1.348-5.388 1.347-1.677-.001-3.266-.363-4.717-1.077l-4.598 1.32.748-4.522c-.931-1.503-1.424-3.238-1.422-5.011.006-5.378 4.385-9.752 9.761-9.752 2.607 0 5.059 1.015 6.903 2.859 1.844 1.844 2.859 4.296 2.859 6.903 0 5.378-4.385 9.752-9.753 9.753l.607-1.62zm3.328-9.752c0-2.259-.88-4.383-2.478-5.981s-3.722-2.478-5.981-2.478-4.383.88-5.981 2.478-2.478 3.722-2.478 5.981c0 1.554.436 3.033 1.26 4.301l.138.214-.492 2.97 3.041-.873.208.123c1.248.739 2.68 1.13 4.148 1.13 2.259 0 4.383-.88 5.981-2.478s2.478-3.722 2.478-5.981zm-4.74 3.015c-.246-.123-1.454-.717-1.679-.799-.225-.082-.389-.123-.553.123s-.635.799-.778.963-.287.184-.533.061c-.246-.123-1.039-.383-1.979-1.221-.73-.65-1.223-1.453-1.366-1.699-.143-.246-.015-.379.108-.501.111-.11.246-.287.369-.43.123-.143.164-.246.246-.41s.041-.307-.02-.43c-.061-.123-.553-1.332-.758-1.824-.199-.48-.4-.415-.553-.422-.143-.007-.307-.008-.471-.008s-.43.061-.655.307c-.225.246-.86.84-.86 2.048s.88 2.376.983 2.519c.102.143 1.731 2.642 4.192 3.705.586.253 1.043.404 1.399.517.589.187 1.125.161 1.549.098.473-.07 1.454-.594 1.658-1.168.205-.574.205-1.066.143-1.168-.061-.102-.224-.164-.47-.287z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
